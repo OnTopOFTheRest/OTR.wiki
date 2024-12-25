@@ -1,3 +1,5 @@
+
+![photo_2024-12-20_19-56-43](https://github.com/user-attachments/assets/836d9390-9a79-4d59-847d-73514998f03d)
 Welcome to the OTR wiki!
 OnTopOFTheRest (OTR): Tokenul care Revoluționează Plățile în Gaming
 
