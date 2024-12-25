@@ -110,5 +110,3 @@ Q4 2024: Extinderea globală și campanii de marketing agresive.
 Tokenul OnTopOFTheRest (OTR) reprezintă o oportunitate unică pentru industria gamingului de a depăși limitele impuse de metodele tradiționale de plată. Cu o viteză uluitoare, taxe minime și transparență totală, OTR are toate ingredientele necesare pentru a deveni un pionier în plățile digitale din gaming.
 
 Fii parte din revoluție și urmărește dezvoltarea OnTopOFTheRest (OTR) pentru a descoperi viitorul plăților digitale în gaming!
-
-![OTR Coin](https://files.fm/u/fhmf5ttj7q)
