@@ -9,7 +9,7 @@ https://bscscan.com/token/0xcc4fed6698350adf958c5335fdbac4ba93334798?a=0x217Ff3C
 Las si Token Contract: 0xCc4fed6698350ADF958C5335FdbaC4bA93334798
 
 Modul de proiect este foarte transparent ,toti oamenii vor fi anuntati la fiecare miscare .
-Toti sunteti in echipa mea <vreau sa participam toti oamenii existenti la acest proiect > dezvoltarea lui depinde ne noi toti ! Noi suntem puterea ,va anunt din nou totul este foarte transparent si toti facem parte din acest proiect ! 
+Toti sunteti in echipa mea <vreau sa participam toti oamenii existenti la acest proiect > dezvoltarea lui depinde de noi toti ! Noi suntem puterea ,va anunt din nou totul este foarte transparent si toti facem parte din acest proiect ! 
 
 Lichiditate avem in : https://pancakeswap.finance/?outputCurrency=0xCc4fed6698350ADF958C5335FdbaC4bA93334798
 
