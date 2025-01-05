@@ -7,4 +7,6 @@ OTR nu este doar despre bogăție materială, ci despre recunoașterea faptului 
 
 „Oamenii sunt luxul monedei” – fiecare utilizator, fiecare visător, fiecare inovator care alege OTR devine o parte esențială din povestea acestei monede. Este un sistem financiar unde valoarea nu se măsoară doar în cifre, ci în impactul pozitiv asupra comunităților și în conexiunile autentice dintre oameni.
 
-OnTopOFTheRest (OTR) – Nu este doar o monedă, este o mișcare globală. Fii parte din poveste. Fii „OnTopOFTheRest”.![](https://www.geckoterminal.com/bsc/pools/0x41d71462fa4ac035686c6de5dba7559bfba1b7e0)
+OnTopOFTheRest (OTR) – Nu este doar o monedă, este o mișcare globală. Fii parte din poveste. Fii „OnTopOFTheRest”.
+
+![](https://www.geckoterminal.com/bsc/pools/0x41d71462fa4ac035686c6de5dba7559bfba1b7e0)
